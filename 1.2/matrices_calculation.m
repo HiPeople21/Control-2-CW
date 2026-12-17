@@ -36,8 +36,8 @@ Bc = [0; 0; M\G];
 
 Ad = eye(4) + ts*(Ac);
 Bd = ts*(Bc);
-Cd = C;
-Dd = D;
+Cd = Cc;
+Dd = Dc;
 
 format short g
 disp('Ac ='), disp(Ac)
