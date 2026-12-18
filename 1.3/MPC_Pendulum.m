@@ -24,7 +24,7 @@ if t == 0 || isempty(Controller)
 
     % weights and horizon
     Q = diag([10 100 1 1]);
-    R = 1;
+    R = 5;
     N = 30;
 
     u_min = -10;
